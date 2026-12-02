@@ -1,0 +1,37 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#061225"/>
+<stop offset="1" stop-color="#124b68"/>
+</linearGradient>
+<linearGradient id="dna">
+<stop stop-color="#00f5ff"/>
+<stop offset="1" stop-color="#5271ff"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="350" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#00dfff" opacity=".25" stroke-width="2">
+<path d="M0 70H180L220 110H350M0 290H170L220 240H300"/>
+<path d="M900 50H1050L1100 100H1200M900 300H1050L1100 250H1200"/>
+</g>
+<g fill="none" stroke="url(#dna)" stroke-width="5">
+<path d="M990 15C1140 90 900 130 1040 180S900 280 1050 340"/>
+<path d="M1110 15C960 90 1200 130 1060 180S1200 280 1050 340"/>
+</g>
+<g stroke="#a0f5ff" stroke-width="2">
+<path d="M1010 40H1090M990 80H1110M985 120H1115M1000 160H1100M1000 200H1100M985 240H1115M1000 280H1100M1020 320H1080"/>
+</g>
+<path d="M35 225H170L205 225L240 180L275 275L310 135L345 225H460" fill="none" stroke="#00f5ff" stroke-width="4"/>
+<g stroke="#54eaff" fill="none" stroke-width="3">
+<path d="M790 65L850 105L910 65L965 105"/>
+<circle cx="790" cy="65" r="10"/>
+<circle cx="850" cy="105" r="10"/>
+<circle cx="910" cy="65" r="10"/>
+<circle cx="965" cy="105" r="10"/>
+</g>
+<path d="M600 245C540 200 510 165 540 135C565 105 585 125 600 150C620 125 650 105 680 135C710 165 660 205 600 245Z" fill="none" stroke="#00dfff" stroke-width="3"/>
+<text x="600" y="145" text-anchor="middle" fill="white" font-size="43" font-weight="bold" font-family="Arial">BIOMEDICAL ENGINEERING</text>
+<text x="600" y="190" text-anchor="middle" fill="#50eaff" font-size="22" letter-spacing="4" font-family="Arial">SCIENCE • TECHNOLOGY • INNOVATION</text>
+<text x="600" y="315" text-anchor="middle" fill="#b4eaff" font-size="16" letter-spacing="3" font-family="Arial">ENGINEERING A HEALTHIER TOMORROW</text>
+</svg>
