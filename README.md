@@ -1,49 +1,109 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Dhanush U!
+<img src="biomed-banner.svg" width="100%" />
 
-### Biomedical Engineering Student | Developer | Innovator
+# 👋 HELLO, I'M DHANUSH U
 
-🎓 Biomedical Engineering Student  
-💡 Interested in Healthcare Technology, IoT & Embedded Systems  
-🚀 Building real-world solutions through technology
+### 🧬 Biomedical Engineering Student | Technology Enthusiast
+
+**Exploring the intersection of Healthcare, Engineering & Innovation**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Dhanush9365-181717?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
+
+</div>
 
 ---
 
-### 🚀 About Me
+## 🧑‍🔬 ABOUT ME
 
-- 🎓 Biomedical Engineering student
-- 🔬 Interested in medical devices and healthcare innovation
-- 💻 Learning Python and embedded systems
-- 🤖 Working on Smart Voice-Based Home Appliances
-- 🏆 Exploring hackathons and innovative projects
+- 🎓 Biomedical Engineering Student at Chennai Institute of Technology
+- 🧬 Passionate about Biomedical Engineering and Healthcare Technology
+- 💻 Exploring Python Programming and Embedded Systems
+- 🤖 Developing IoT and Smart Healthcare solutions
+- 🔬 Interested in Medical Devices, Sensors and Electronics
+- 🚀 Building technology-driven solutions for real-world problems
 
-### 🛠️ Skills & Technologies
+---
 
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-black?style=for-the-badge&logo=espressif)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+## 🛠️ TECH STACK
+
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Hardware & Embedded Systems
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-### 📂 Featured Projects
+### Development Tools
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
 
-**1. Smart Voice-Based Home Appliances**
+---
 
-Voice-controlled home automation using ESP32 to operate household appliances.
+## 🚀 FEATURED PROJECTS
 
-**2. Rajasthan Royals Scouting Intelligence**
+### 1. 🏠 Smart Voice-Based Home Appliances
 
-A cricket scouting analytics dashboard built using Python and Streamlit.
+A voice-controlled home automation system using ESP32 to control household appliances.
 
-### 📊 GitHub Statistics
+**Technologies:** Python | ESP32 | IoT | Arduino
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhanush9365&show_icons=true&theme=tokyonight)
+[View Project](https://github.com/Dhanush9365/Project-1)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush9365&layout=compact&theme=tokyonight)
+### 2. 🏏 Rajasthan Royals Scouting Intelligence
 
-### 🤝 Connect With Me
+A cricket scouting and player analytics dashboard built using Python and Streamlit.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
+**Technologies:** Python | Streamlit | Data Analytics
+
+[View Project](https://github.com/Dhanush9365/superrr-selector)
+
+### 3. 🩺 Biomedical Engineering Projects
+
+Exploring biomedical devices, healthcare technologies, sensor-based systems and medical innovation.
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Dhanush9365&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush9365&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+---
+
+## 🎯 CURRENT INTERESTS
+
+- Biomedical Instrumentation
+- Medical Electronics
+- Internet of Things (IoT)
+- Artificial Intelligence in Healthcare
+- Embedded Systems
+- Healthcare Innovation
+
+---
+
+## 🤝 CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
+
+**Let's connect, collaborate and innovate!**
+
+</div>
+
+---
+
+<div align="center">
+
+### 🧬 ENGINEERING TECHNOLOGY FOR BETTER HEALTHCARE
+
+*Learning • Building • Innovating*
 
 </div>
