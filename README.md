@@ -1,15 +1,15 @@
 
 <div align="center">
 
-<img src="biomed-banner.svg" width="100%" />
+<img src="./biomed-banner.svg" width="100%" alt="Biomedical Engineering Banner"/>
 
-# 👋 HELLO, I'M DHANUSH U
+# 👋 Hi, I'm Dhanush U!
 
-### 🧬 Biomedical Engineering Student | Technology Enthusiast
+### 🧬 Biomedical Engineering Student | Developer | Innovator
 
-**Exploring the intersection of Healthcare, Engineering & Innovation**
+**Bridging Healthcare, Science and Technology**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dhanush9365-181717?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
+[![GitHub](https://img.shields.io/badge/GitHub-Dhanush9365-black?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
 
 </div>
 
@@ -17,51 +17,65 @@
 
 ## 🧑‍🔬 ABOUT ME
 
-- 🎓 Biomedical Engineering Student at Chennai Institute of Technology
-- 🧬 Passionate about Biomedical Engineering and Healthcare Technology
-- 💻 Exploring Python Programming and Embedded Systems
-- 🤖 Developing IoT and Smart Healthcare solutions
-- 🔬 Interested in Medical Devices, Sensors and Electronics
-- 🚀 Building technology-driven solutions for real-world problems
+🎓 Biomedical Engineering Student at Chennai Institute of Technology
+
+- 🧬 Passionate about Biomedical Engineering and Healthcare Innovation.
+- 🔬 Interested in Medical Devices and Biomedical Instrumentation.
+- 💻 Exploring Python Programming and Embedded Systems.
+- 🤖 Developing IoT and Smart Automation Solutions.
+- 🧠 Interested in AI applications in Healthcare.
+- 🚀 Building technology-driven solutions for real-world problems.
 
 ---
 
-## 🛠️ TECH STACK
+## 🛠️ TECHNOLOGIES & TOOLS
 
-### Programming
+<div align="center">
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Hardware & Embedded Systems
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-### Development Tools
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+
+</div>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-### 1. 🏠 Smart Voice-Based Home Appliances
+### 🏠 1. Smart Voice-Based Home Appliances
 
-A voice-controlled home automation system using ESP32 to control household appliances.
+A voice-controlled home automation system that allows users to control household appliances using voice commands.
 
-**Technologies:** Python | ESP32 | IoT | Arduino
+**Tech Stack:** Python | ESP32 | IoT | Arduino
 
-[View Project](https://github.com/Dhanush9365/Project-1)
+[Explore Project](https://github.com/Dhanush9365/Project-1)
 
-### 2. 🏏 Rajasthan Royals Scouting Intelligence
+### 🏏 2. Rajasthan Royals Scouting Intelligence
 
-A cricket scouting and player analytics dashboard built using Python and Streamlit.
+A cricket scouting intelligence dashboard for player analysis and performance evaluation.
 
-**Technologies:** Python | Streamlit | Data Analytics
+**Tech Stack:** Python | Streamlit | Data Analytics
 
-[View Project](https://github.com/Dhanush9365/superrr-selector)
+[Explore Project](https://github.com/Dhanush9365/superrr-selector)
 
-### 3. 🩺 Biomedical Engineering Projects
+### 🩺 3. Biomedical Engineering & Healthcare Innovation
 
-Exploring biomedical devices, healthcare technologies, sensor-based systems and medical innovation.
+Exploring medical devices, biomedical sensors, healthcare technologies and innovative engineering solutions.
+
+---
+
+## 🧬 AREAS OF INTEREST
+
+| Domain | Interests |
+|---|---|
+| Biomedical | Medical Instrumentation |
+| Healthcare | Medical Devices |
+| Technology | Artificial Intelligence |
+| Electronics | Embedded Systems |
+| Innovation | Internet of Things |
+| Research | Healthcare Technology |
 
 ---
 
@@ -69,22 +83,23 @@ Exploring biomedical devices, healthcare technologies, sensor-based systems and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dhanush9365&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Dhanush9365&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush9365&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush9365&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Dhanush9365&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🎯 CURRENT INTERESTS
+## 🎯 CURRENT GOALS
 
-- Biomedical Instrumentation
-- Medical Electronics
-- Internet of Things (IoT)
-- Artificial Intelligence in Healthcare
-- Embedded Systems
-- Healthcare Innovation
+- 📚 Improve biomedical engineering knowledge.
+- 💻 Develop advanced programming skills.
+- 🔬 Explore medical electronics and instrumentation.
+- 🤖 Build innovative healthcare and IoT projects.
+- 🏆 Participate in hackathons and technical competitions.
 
 ---
 
@@ -92,18 +107,12 @@ Exploring biomedical devices, healthcare technologies, sensor-based systems and 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Dhanush9365)
 
 **Let's connect, collaborate and innovate!**
 
-</div>
+### 🧬 ENGINEERING A HEALTHIER TOMORROW
 
----
-
-<div align="center">
-
-### 🧬 ENGINEERING TECHNOLOGY FOR BETTER HEALTHCARE
-
-*Learning • Building • Innovating*
+*Learn • Build • Innovate • Inspire*
 
 </div>
